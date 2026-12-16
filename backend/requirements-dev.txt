@@ -394,9 +394,9 @@ google-api-core==2.44.0 \
     # via
     #   -c requirements.txt
     #   google-api-python-client
-google-api-python-client==2.201.0 \
-    --hash=sha256:2d9bf1ba3f12eee8ed3d0f1791ce0605d163432f496baa72d3677faa2cf097d6 \
-    --hash=sha256:d5691982abd7287f53cb0b0e0c6a9984d4103cf864ea0a88cb6e4347bbaf70de
+google-api-python-client==2.204.1 \
+    --hash=sha256:26012074fbe9191b93f910d57083be17dfa9ba9a7da6382466058a3e175873a1 \
+    --hash=sha256:3ceead4353da46a8f9ee8b72e8685a548e9def14ccb4bb98b53d5f869c2f2391
     # via
     #   -c requirements.txt
     #   -r requirements.in
