@@ -400,9 +400,9 @@ google-api-python-client==2.201.0 \
     # via
     #   -c requirements.txt
     #   -r requirements.in
-google-auth==2.62.1 \
-    --hash=sha256:015399a5abde39033c69404cc1c079e6d4c2de2993e164c9f4eac6e5376ad72b \
-    --hash=sha256:3c8e1ce2553784ae17fd220e6f88df3281d86ab98019278f436d06dffab17a9e
+google-auth==2.63.5 \
+    --hash=sha256:bfe8f0e09f8e58e8e4c84cb05852a6ec7cfc41f843700b5ff79f3fd77e06914f \
+    --hash=sha256:f3f9ca7647419e331d8e3683f4347afc0ef55e7d1f7e7d350de3291fa8dfaf42
     # via
     #   -c requirements.txt
     #   -r requirements.in
