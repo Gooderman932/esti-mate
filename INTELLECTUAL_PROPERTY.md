@@ -15,7 +15,7 @@ This page lists what is owned in this repository, how each item is protected, an
 | SPDX identifier       | `LicenseRef-PDH-Proprietary`                                                                                                      |
 | Repository visibility | **Public** — anyone can read this code. Copyright still applies, but trade-secret protection is lost for anything published here. |
 | IP tier               | Tier 1 — High IP                                                                                                                  |
-| Account-wide registry | `Gooderman932/business_database → ip-registry/IP_REGISTRY.md`                                                                     |
+Licensing inquiries: contact the repository owner via GitHub.
 | Contact               | admin@poordudeholdings.com                                                                                                        |
 
 ## Controlling notices
