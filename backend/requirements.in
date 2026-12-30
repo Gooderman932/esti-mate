@@ -19,7 +19,7 @@ google-auth>=2.49,<3
 # (pymongo.AsyncMongoClient); plan that migration before Motor 4.
 motor>=3.7,<4
 pydantic>=2.13,<3
-python-dotenv>=1.2,<2
+python-dotenv>=1.2.5,<2
 starlette
 # Stripe SDK majors change the pinned Stripe API version; upgrade deliberately.
 stripe>=15.2,<16
